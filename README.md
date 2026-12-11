@@ -48,7 +48,4 @@ npm run dev
 
 Open the application at: http://localhost:5173
 
-## Author
-Vignesh Jagadeesan
 
-GitHub: https://github.com/vigneshmkrinfotech-glitch
